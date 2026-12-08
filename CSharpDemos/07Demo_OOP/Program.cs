@@ -7,31 +7,37 @@ namespace _07Demo_OOP
         static void Main(string[] args)
         {
             Emp emp = new Emp();
+            Console.WriteLine("Enter is Active Emp?: ");
+            emp.IsActive = Convert.ToBoolean(Console.ReadLine());
+            //if (ip)
+            //{
+            //    emp.IsActive = true;
+            //}
 
-            Console.WriteLine("Enter Id: ");
-            emp.Id = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine(emp.Id);
+            //Console.WriteLine("Enter Id: ");
+            //emp.Id = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine(emp.Id);
 
-            Console.WriteLine("Enter name : ");
-            emp.Name = Console.ReadLine();
-            if (emp.Name != null)
-            {
-                Console.WriteLine(emp.Name);
-            }
-            else
-            {
-                Console.WriteLine("Name should be Hugh Jackman Only");
-            }
+            //Console.WriteLine("Enter name : ");
+            //emp.Name = Console.ReadLine();
+            //if (emp.Name != null)
+            //{
+            //    Console.WriteLine(emp.Name);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Name should be Hugh Jackman Only");
+            //}
 
 
-            Console.WriteLine("Enter address : ");
-            emp.Address = Console.ReadLine();
-            Console.WriteLine(emp.Address);
+            //Console.WriteLine("Enter address : ");
+            //emp.Address = Console.ReadLine();
+            //Console.WriteLine(emp.Address);
 
-            int id = Convert.ToInt32(Console.ReadLine());
-            emp.Id = id;
-            int empid = emp.Id;
-            Console.WriteLine(empid);
+            //int id = Convert.ToInt32(Console.ReadLine());
+            //emp.Id = id;
+            //int empid = emp.Id;
+            //Console.WriteLine(empid);
 
 
 
@@ -52,6 +58,14 @@ namespace _07Demo_OOP
         private int _Id;
         private string _Name;
         private string _Address;
+        private bool _IsActive;// only setter
+        private string[] _Projects = new string[] { "UIProj", "WebProj" };// only getter 
+        //private MyClass _MyClass;
+
+        //public MyClass MyClassObj
+        //{
+        //    get { return new MyClass(); }
+        //}
 
         #region Getter, Setter Old Way
         //public void set_Id(int id) 
@@ -130,8 +144,31 @@ namespace _07Demo_OOP
         {
             set { _Address = value; }
             get { return _Address; }
-        } 
+        }
+
+        public bool IsActive
+        {
+            set
+            {
+                _IsActive = value;
+                if (_IsActive)
+                {
+                    for (int i = 0; i < _Projects.Length; i++)
+                    {
+                        Console.WriteLine(Projects[i]);
+                    }
+                }
+            }
+        }
+        public string[] Projects
+        {
+            get { return _Projects; }
+        }
         #endregion
+
+    }
+    public class MyClass
+    {
 
     }
 
