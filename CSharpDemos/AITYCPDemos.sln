@@ -45,6 +45,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "19Demo_MultiCastDelegate", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "20Demo_Events", "20Demo_Events\20Demo_Events.csproj", "{AD28F45D-C3D4-4F85-A440-3F5B41617DCC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "21Demo_ObserverDesignPattern", "21Demo_ObserverDesignPattern\21Demo_ObserverDesignPattern.csproj", "{ED1F169D-55CB-47E5-A03A-22923475DE9F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -135,6 +137,10 @@ Global
 		{AD28F45D-C3D4-4F85-A440-3F5B41617DCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AD28F45D-C3D4-4F85-A440-3F5B41617DCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AD28F45D-C3D4-4F85-A440-3F5B41617DCC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED1F169D-55CB-47E5-A03A-22923475DE9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED1F169D-55CB-47E5-A03A-22923475DE9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED1F169D-55CB-47E5-A03A-22923475DE9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED1F169D-55CB-47E5-A03A-22923475DE9F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
