@@ -53,6 +53,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "23Demo_Generic", "23Demo_Ge
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "24Demo_GenericCollection", "24Demo_GenericCollection\24Demo_GenericCollection.csproj", "{4BD875A2-FCDF-46DB-B251-5EC55A3554A5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "25Demo_FileIO", "25Demo_FileIO\25Demo_FileIO.csproj", "{64EDF9DA-ABAC-4393-AB4B-E76EF449A644}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "26Demo_BinaryFormatter", "26Demo_BinaryFormatter\26Demo_BinaryFormatter.csproj", "{1443B390-1046-4F94-B6C4-E9B0BBE6241C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "27Demo_XMLSerialization", "27Demo_XMLSerialization\27Demo_XMLSerialization.csproj", "{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -159,6 +165,18 @@ Global
 		{4BD875A2-FCDF-46DB-B251-5EC55A3554A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4BD875A2-FCDF-46DB-B251-5EC55A3554A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4BD875A2-FCDF-46DB-B251-5EC55A3554A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64EDF9DA-ABAC-4393-AB4B-E76EF449A644}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64EDF9DA-ABAC-4393-AB4B-E76EF449A644}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64EDF9DA-ABAC-4393-AB4B-E76EF449A644}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64EDF9DA-ABAC-4393-AB4B-E76EF449A644}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1443B390-1046-4F94-B6C4-E9B0BBE6241C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1443B390-1046-4F94-B6C4-E9B0BBE6241C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1443B390-1046-4F94-B6C4-E9B0BBE6241C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1443B390-1046-4F94-B6C4-E9B0BBE6241C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
