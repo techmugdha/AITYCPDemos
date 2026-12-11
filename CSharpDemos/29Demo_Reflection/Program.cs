@@ -16,6 +16,9 @@ namespace _29Demo_Reflection
             for (int i = 0; i < allTypes.Length; i++)
             {
                 Type type = allTypes[i];
+
+     object dynamicallyCreatedObject = asm.CreateInstance(type.FullName);
+
                 //Console.WriteLine(type.Namespace);
                 //Console.WriteLine(type.Name);
                 MethodInfo[] allMethods = type.GetMethods();
@@ -40,10 +43,36 @@ namespace _29Demo_Reflection
                         //}
                         methodsignature = methodsignature + para.ParameterType.ToString() + " " + para.Name + ",";
                     }
+                    
+        object[] inputValues = new object[allParameters.Length];
+
+        for (int v = 0; v < inputValues.Length; v++)
+        { 
+            ParameterInfo currentParameter = allParameters[v];
+
+            Console.WriteLine($"Enter value for {currentParameter.Name} of type = {currentParameter.ParameterType.ToString()}");
+
+         inputValues[v] = Convert.ChangeType(Console.ReadLine(), currentParameter.ParameterType);
+        }
+
+
                     // int Add(int x,int y)// int sub(int x,int y)
                     methodsignature = methodsignature.TrimEnd(',');
                     methodsignature = methodsignature + " )";
                     Console.WriteLine(methodsignature);
+
+                    object? result = type.InvokeMember(
+                                           method.Name,
+                                           BindingFlags.Public |
+                                           BindingFlags.Instance|
+                                           BindingFlags.InvokeMethod,
+                                           null,
+                                           dynamicallyCreatedObject,
+                                           inputValues
+                                           //new object[] {30,20 }
+                                                    );
+
+                    Console.WriteLine($"Result = {result}");
                 }
             }
         }
