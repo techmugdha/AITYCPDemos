@@ -81,20 +81,20 @@ namespace _27Demo_XMLSerialization
 
             #region Read JSON
 
-            FileStream fs = null;
-            if (File.Exists(filePath1))
-            {
-                fs = new FileStream(filePath1, FileMode.Open, FileAccess.Read);
-            }
-            else
-            {
-                Console.WriteLine("File does not exisit!");
-            }
+            //FileStream fs = null;
+            //if (File.Exists(filePath1))
+            //{
+            //    fs = new FileStream(filePath1, FileMode.Open, FileAccess.Read);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("File does not exisit!");
+            //}
 
-            Emp emp1 = JsonSerializer.Deserialize<Emp>(fs);
+            //Emp emp1 = JsonSerializer.Deserialize<Emp>(fs);
            
-            fs.Close();
-            emp1.GetDetails();
+            //fs.Close();
+            //emp1.GetDetails();
 
             #endregion
         }

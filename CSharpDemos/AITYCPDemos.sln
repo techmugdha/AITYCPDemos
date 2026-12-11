@@ -59,6 +59,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "26Demo_BinaryFormatter", "2
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "27Demo_XMLSerialization", "27Demo_XMLSerialization\27Demo_XMLSerialization.csproj", "{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "28Demo_MyLib", "28Demo_MyLib\28Demo_MyLib.csproj", "{AA853F88-76A5-4C99-9C5D-CAA475A62779}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "29Demo_Reflection", "29Demo_Reflection\29Demo_Reflection.csproj", "{97A66AFA-9A10-4872-A88F-FC1B478A4ADA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -177,6 +181,14 @@ Global
 		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{10F595DA-9FC2-4FD4-8F30-207DC31FABCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA853F88-76A5-4C99-9C5D-CAA475A62779}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA853F88-76A5-4C99-9C5D-CAA475A62779}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA853F88-76A5-4C99-9C5D-CAA475A62779}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA853F88-76A5-4C99-9C5D-CAA475A62779}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97A66AFA-9A10-4872-A88F-FC1B478A4ADA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97A66AFA-9A10-4872-A88F-FC1B478A4ADA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97A66AFA-9A10-4872-A88F-FC1B478A4ADA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97A66AFA-9A10-4872-A88F-FC1B478A4ADA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
