@@ -203,7 +203,9 @@ namespace _37Demo_CShapFeatures
     }
     public static class MyExtensionClass
     {
-        // public static T MySum<T>(this IEnumerable<T> arr) 
+        //public static T MySum<T>(this IEnumerable<T> arr) 
+        //{
+        //}
         public static List<T> ConvertToList<T>(this IEnumerable<T> arr)
         {
             List<T> lst = new List<T>();
