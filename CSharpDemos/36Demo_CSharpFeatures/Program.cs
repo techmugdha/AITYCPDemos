@@ -1,4 +1,8 @@
-﻿namespace _36Demo_CSharpFeatures
+﻿using System;
+using System.ComponentModel.DataAnnotations;
+using System.Xml.Linq;
+
+namespace _36Demo_CSharpFeatures
 {
     internal class Program
     {
@@ -106,60 +110,152 @@
 
             #endregion
 
-            //int[] array = { 1, 2, 3 ,2, 6, 1};
-            
-            //int maxNo = array.Max();
-            //Console.WriteLine(maxNo);
+            #region Extention Methods
+            ////int[] array = { 1, 2, 3 ,2, 6, 1};
 
-            //int sum = array.Sum();
-            //Console.WriteLine(sum);
+            ////int maxNo = array.Max();
+            ////Console.WriteLine(maxNo);
 
-            //string[] words = { "one", "blue", "sum"};
+            ////int sum = array.Sum();
+            ////Console.WriteLine(sum);
 
-            //string strMax = words.Max();
-            //Console.WriteLine(strMax);
+            ////string[] words = { "one", "blue", "sum"};
 
-            //int strSum = words.Sum(); // This is wrong
+            ////string strMax = words.Max();
+            ////Console.WriteLine(strMax);
 
-            //-------------------------------------------
+            ////int strSum = words.Sum(); // This is wrong
 
-            //Demo demo = new Demo();
-            //var list = demo.MyToList(array);
-            //foreach (int no in list)
+            ////-------------------------------------------
+
+            ////Demo demo = new Demo();
+            ////var list = demo.MyToList(array);
+            ////foreach (int no in list)
+            ////{
+            ////    Console.WriteLine(no);
+            ////}
+
+            ////----------------------------------
+
+            ////Demo demo = new Demo();
+
+            //Console.WriteLine("Enter your email id: ");
+            //string? email = Console.ReadLine();
+
+            ////if (CheckForValidEmail(email))
+            ////if (demo.CheckForValidEmail(email))
+            ////if (Demo.CheckForValidEmail(email,10))
+            //if (email.CheckForValidEmail(10))
             //{
-            //    Console.WriteLine(no);
+            //    Console.WriteLine("Valid Email Id");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("InValid Email Id");
             //}
 
-            //----------------------------------
+            //int[] numbers = { 1, 2, 3, 4, 5 };
+            //List<int> nos = numbers.MyToList();
+            //foreach (var item in nos)
+            //{
+            //    Console.WriteLine(item);
+            //} 
+            #endregion
 
-            //Demo demo = new Demo();
+            #region Anonymouis Types
+            #region User Inputs with Object Initializer
+            //Emp emp = null;
+            // These records we are getting from MS SQLServer Database:
+            //Console.WriteLine("Enter empId: ");
+            //int id = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Enter empName: ");
+            //string nm = Console.ReadLine();
+            //Console.WriteLine("Enter empDept: ");
+            //string dept = Console.ReadLine();
+            //Console.WriteLine("Enter empSalary: ");
+            //double sal = Convert.ToDouble(Console.ReadLine());
 
-            Console.WriteLine("Enter your email id: ");
-            string? email = Console.ReadLine();
 
-            //if (CheckForValidEmail(email))
-            //if (demo.CheckForValidEmail(email))
-            //if (Demo.CheckForValidEmail(email,10))
-            if (email.CheckForValidEmail(10))
-            {
-                Console.WriteLine("Valid Email Id");
-            }
-            else
-            {
-                Console.WriteLine("InValid Email Id");
-            }
+            //Emp emp = new Emp() {Id=id,Name=nm ,Salary = sal, Dept=dept };
 
-            int[] numbers = { 1, 2, 3, 4, 5 };
-            List<int> nos = numbers.MyToList();
-            foreach (var item in nos)
-            {
-                Console.WriteLine(item);
-            }
+            //emp.GetEmpDetails(); 
+            #endregion
+
+            #region Temporary Holder Classess
+            ////Holder holder = new Holder();
+
+            //// fetching records from database
+            //Console.WriteLine("Enter Name: ");
+            //holder.Name= Console.ReadLine();
+            //Console.WriteLine("Enter Dept: ");
+            //holder.Dept = Console.ReadLine();
+
+            //holder.UIInputs();
+
+            //Holder1 holder1 = new Holder1();
+
+            //// fetching records from database
+            //Console.WriteLine("Enter Name: ");
+            //holder1.Name = Console.ReadLine();
+            //Console.WriteLine("Enter Sal: ");
+            //holder1.Sal =Convert.ToDouble(Console.ReadLine());
+
+            //holder1.UIInputs(); 
+            #endregion
+
+            #region Anonymous Types
+            // // fetching records from database
+
+            // Console.WriteLine("Enter Name: ");
+            // string nm = Console.ReadLine();
+            // Console.WriteLine("Enter Dept: ");
+
+            // string dept = Console.ReadLine();
+
+            // var holder = new { Name = nm, Dept = dept };
+            // Console.WriteLine($"NAme: {holder.Name}, Dept: {holder.Dept}");
+
+            // Console.WriteLine();
+
+
+            // // fetching records from database
+            // Console.WriteLine("Enter Name: ");
+            // string name = Console.ReadLine();
+            // Console.WriteLine("Enter Sal: ");
+            //double salary = Convert.ToDouble(Console.ReadLine());
+            // // 
+            // //These are temporrary holder/ these are local variables/ local classes
+            // var holder2 = new { Name = name, Salary = salary };
+
+            // Console.WriteLine($"Name: {holder2.Name}, Salary: {holder2.Salary}"); 
+            #endregion
+
+            #endregion
         }
-
        
     }
 
+    // POCO 
+    public class Holder
+    {
+        public string Name { get; set; }
+        public string Dept { get; set; }
+        public void UIInputs()
+        {
+            Console.WriteLine($"NAme: {Name}, Dept: {Dept}");
+        }
+    }
+
+    //POCO
+    public class Holder1
+    {
+        public string Name { get; set; }
+        public double Sal { get; set; }
+        public void UIInputs()
+        {
+            Console.WriteLine($"NAme: {Name}, Salary: {Sal}");
+        }
+    }
     public static class Demo
     {
         public static List<int> MyToList(this int[] arr)
@@ -207,5 +303,10 @@
         //    Salary = sal;
         //} 
         #endregion
+
+        public void GetEmpDetails()
+        {
+            Console.WriteLine($"Id: {Id}, NAme: {Name}, Dept: {Dept}, Salary: {Salary}");
+        }
     }
 }

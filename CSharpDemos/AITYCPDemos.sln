@@ -77,6 +77,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "35Demo_MyORM", "35Demo_MyOR
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "36Demo_CSharpFeatures", "36Demo_CSharpFeatures\36Demo_CSharpFeatures.csproj", "{034A2172-7BF9-4F08-A588-86F6D24C38C2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "37Demo_CShapFeatures", "37Demo_CShapFeatures\37Demo_CShapFeatures.csproj", "{C3127A4E-DAC7-453C-8E7F-FA4D270670F6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -231,6 +233,10 @@ Global
 		{034A2172-7BF9-4F08-A588-86F6D24C38C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{034A2172-7BF9-4F08-A588-86F6D24C38C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{034A2172-7BF9-4F08-A588-86F6D24C38C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3127A4E-DAC7-453C-8E7F-FA4D270670F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3127A4E-DAC7-453C-8E7F-FA4D270670F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3127A4E-DAC7-453C-8E7F-FA4D270670F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3127A4E-DAC7-453C-8E7F-FA4D270670F6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
