@@ -87,6 +87,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "40Demo_GarbageCollector", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "41Demo_LINQ", "41Demo_LINQ\41Demo_LINQ.csproj", "{132CC4D0-2C5C-4A8F-82E9-E965D56E9E49}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "42Demo_LINQ", "42Demo_LINQ\42Demo_LINQ.csproj", "{F3432B25-EACB-4563-99C5-9EEBBEE2E574}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -261,6 +263,10 @@ Global
 		{132CC4D0-2C5C-4A8F-82E9-E965D56E9E49}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{132CC4D0-2C5C-4A8F-82E9-E965D56E9E49}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{132CC4D0-2C5C-4A8F-82E9-E965D56E9E49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3432B25-EACB-4563-99C5-9EEBBEE2E574}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3432B25-EACB-4563-99C5-9EEBBEE2E574}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3432B25-EACB-4563-99C5-9EEBBEE2E574}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3432B25-EACB-4563-99C5-9EEBBEE2E574}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
