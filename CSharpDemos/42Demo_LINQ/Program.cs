@@ -132,8 +132,9 @@ namespace _42Demo_LINQ
 
             int[] arr = { 1,5,2,8,3,6,4,10,9};
             var numbers = (from no in arr
-                           where no % 2 ==0
                           
+                           where (no % 2 ==0) orderby no descending
+                                
                            select no);
 
             foreach (var no in numbers)
