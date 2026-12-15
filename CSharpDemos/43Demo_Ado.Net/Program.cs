@@ -36,7 +36,7 @@ namespace _43Demo_Ado.Net
             //    Console.WriteLine($"Id: {id}, Name: {name}, Address: {address}");
             //}
 
-            //con.Close(); 
+            //con.Close();
             #endregion
 
             #region INSERT Records
@@ -76,21 +76,21 @@ namespace _43Demo_Ado.Net
 
             #endregion
 
-            #region Update Records
+            #region Delete Records
 
-            SqlConnection con = new SqlConnection(connectionString);
+            //SqlConnection con = new SqlConnection(connectionString);
 
-            string updateQuery = "Delete from Emp where Id = 2";
-            SqlCommand cmd = new SqlCommand(updateQuery, con);
+            //string updateQuery = "Delete from Emp where Id = 2";
+            //SqlCommand cmd = new SqlCommand(updateQuery, con);
 
-            con.Open();
-            int noOfRowsAffected = cmd.ExecuteNonQuery();
-            con.Close();
+            //con.Open();
+            //int noOfRowsAffected = cmd.ExecuteNonQuery();
+            //con.Close();
 
-            if (noOfRowsAffected > 0)
-            {
-                Console.WriteLine("Deleted records successfully!");
-            }
+            //if (noOfRowsAffected > 0)
+            //{
+            //    Console.WriteLine("Deleted records successfully!");
+            //}
 
             #endregion
         }
