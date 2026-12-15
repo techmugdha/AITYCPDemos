@@ -1,5 +1,6 @@
 ﻿using _44Demo_Connected.Models;
 using Microsoft.Data.SqlClient;
+using System;
 
 namespace _44Demo_Connected.DataAccessLayer
 {
@@ -17,7 +18,7 @@ namespace _44Demo_Connected.DataAccessLayer
             {
                 //con.ConnectionString = conStr;
                 con.Open();
-                using(SqlCommand cmd = new SqlCommand())
+                using (SqlCommand cmd = new SqlCommand())
                 {
                     cmd.Connection = con;
                     cmd.CommandText = "SELECT * FROM Emp";
@@ -25,9 +26,10 @@ namespace _44Demo_Connected.DataAccessLayer
 
                     SqlDataReader reader = cmd.ExecuteReader();
 
-                    while (reader.Read()) 
+                    while (reader.Read())
                     {
-                        emps.Add(new Emp() { 
+                        emps.Add(new Emp()
+                        {
                             Id = Convert.ToInt32(reader["Id"]),
                             Name = reader["Name"].ToString(),
                             Address = reader["Address"].ToString(),
@@ -57,7 +59,7 @@ namespace _44Demo_Connected.DataAccessLayer
 
                     while (reader.Read())
                     {
-                       emp = new Emp()
+                        emp = new Emp()
                         {
                             Id = Convert.ToInt32(reader["Id"]),
                             Name = reader["Name"].ToString(),
@@ -83,7 +85,7 @@ namespace _44Demo_Connected.DataAccessLayer
                     cmd.CommandText = $"insert into Emp values({empObj.Id},'{empObj.Name}','{empObj.Address}')";
                     cmd.CommandType = System.Data.CommandType.Text;
 
-                   noOfRowsAffected = cmd.ExecuteNonQuery();
+                    noOfRowsAffected = cmd.ExecuteNonQuery();
                 }
             }
 
@@ -130,6 +132,64 @@ namespace _44Demo_Connected.DataAccessLayer
             }
 
             return noOfRowsAffected;
+        }
+
+        public void InsertDepartment(string deptName)
+        {
+            using (SqlConnection con = new SqlConnection(conStr))
+            {
+                con.Open();
+                using (SqlCommand cmd = new SqlCommand())
+                {
+                    cmd.Connection = con;
+                    cmd.CommandText = "InsertDepartment";
+                    cmd.CommandType = System.Data.CommandType.StoredProcedure;
+                    cmd.Parameters.AddWithValue("@DepartmentName", deptName);
+
+                    cmd.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public void InsertEmployee(string empName, int deptId)
+        {
+            using (SqlConnection con = new SqlConnection(conStr))
+            {
+                con.Open();
+                using (SqlCommand cmd = new SqlCommand())
+                {
+                    cmd.Connection = con;
+                    cmd.CommandText = "InsertEmployee";
+                    cmd.CommandType = System.Data.CommandType.StoredProcedure;
+                    cmd.Parameters.AddWithValue("@EmployeeName", empName);
+                    cmd.Parameters.AddWithValue("@DepartmentId", deptId);
+
+                    cmd.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public void GetEmployeeByDeptId(int id)
+        {
+            using (SqlConnection con = new SqlConnection(conStr))
+            {
+                con.Open();
+                using (SqlCommand cmd = new SqlCommand())
+                {
+                    cmd.Connection = con;
+                    cmd.CommandText = "GetEmployeeByDepartment";
+                    cmd.CommandType = System.Data.CommandType.StoredProcedure;
+                    cmd.Parameters.AddWithValue("@DepartmentId", id);
+
+                    using (var reader = cmd.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            Console.WriteLine($"Id: {Convert.ToInt32(reader["EmployeeId"])}, Name: {reader["EmployeeName"].ToString()}");
+                        }
+                    }
+                }
+            }
         }
     }
 }

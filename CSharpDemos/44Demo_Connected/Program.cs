@@ -9,12 +9,17 @@ namespace _44Demo_Connected
         static void Main(string[] args)
         {
             CdacDbContext _dbContext = new CdacDbContext();
+
             int noOfRowsAffteced = 0;
-            while (true) 
+
+            while (true)
             {
                 Console.WriteLine("Enter your Database Operation Choice:");
                 Console.WriteLine("1. Select 2. Select By ID, 3. Insert 4. Update, 5. Delete");
+                Console.WriteLine("Enter Choice for StoredProcedures 6. Insert Dept, 7. Insert Emp, 8. GetEmp by Dept");
+
                 int opChoice = Convert.ToInt32(Console.ReadLine());
+
                 switch (opChoice)
                 {
                     case 1:
@@ -28,21 +33,24 @@ namespace _44Demo_Connected
                         Console.WriteLine("Enter id of the Employee to be searched: ");
                         int selectById = Convert.ToInt32(Console.ReadLine());
 
-                        //var e = _dbContext.GetAllEmps().Where(e=>e.Id == selectById);
+                        //var emp = _dbContext.GetAllEmps().Where(e=>e.Id == selectById);
 
-                        Emp emp =_dbContext.GetEmpById(selectById);
+                        Emp emp = _dbContext.GetEmpById(selectById);
 
                         Console.WriteLine($"Id: {emp.Id}, Name: {emp.Name}, Address: {emp.Address}");
                         break;
                     case 3:
                         Emp empToBeInserted = new Emp();
+
                         Console.WriteLine("Enter new Id: ");
-                        empToBeInserted.Id = Convert.ToInt32(Console.ReadLine()) ;
+                        empToBeInserted.Id = Convert.ToInt32(Console.ReadLine());
                         Console.WriteLine("Enter new Name: ");
                         empToBeInserted.Name = Console.ReadLine();
                         Console.WriteLine("Enter new Address: ");
                         empToBeInserted.Address = Console.ReadLine();
+
                         noOfRowsAffteced = _dbContext.AddEmp(empToBeInserted);
+
                         if (noOfRowsAffteced > 0)
                         {
                             Console.WriteLine("Record inserted successfully");
@@ -59,6 +67,7 @@ namespace _44Demo_Connected
                         empToBeUpdated.Address = Console.ReadLine();
 
                         noOfRowsAffteced = _dbContext.EditEmp(empToBeUpdated, empToBeUpdated.Id);
+
                         if (noOfRowsAffteced > 0)
                         {
                             Console.WriteLine("Record updated successfully");
@@ -74,6 +83,23 @@ namespace _44Demo_Connected
                         {
                             Console.WriteLine("Record deleted successfully");
                         }
+                        break;
+                    case 6:
+                        _dbContext.InsertDepartment("IT"); // deptId  = 1
+                        _dbContext.InsertDepartment("Sales"); // deptId  = 2
+                        break;
+                    case 7:
+                        _dbContext.InsertEmployee("Timothy", 1);
+                        _dbContext.InsertEmployee("Peter", 1);
+                        _dbContext.InsertEmployee("Tina", 2);
+                        _dbContext.InsertEmployee("Hugh", 1);
+                        _dbContext.InsertEmployee("Jack", 2);
+                        _dbContext.InsertEmployee("Tom", 1);
+                        break;
+                    case 8:
+                        Console.WriteLine("Enter dept id: ");
+                        int dId = Convert.ToInt32(Console.ReadLine());
+                        _dbContext.GetEmployeeByDeptId(dId);
                         break;
                     default:
                         Console.WriteLine("Invalid Db Operation");
