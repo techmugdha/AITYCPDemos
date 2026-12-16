@@ -85,8 +85,8 @@ namespace _44Demo_Connected
                         }
                         break;
                     case 6:
-                        _dbContext.InsertDepartment("IT"); // deptId  = 1
-                        _dbContext.InsertDepartment("Sales"); // deptId  = 2
+                        //_dbContext.InsertDepartment("IT"); // deptId  = 1
+                        //_dbContext.InsertDepartment("Sales"); // deptId  = 2
                         break;
                     case 7:
                         _dbContext.InsertEmployee("Timothy", 1);
