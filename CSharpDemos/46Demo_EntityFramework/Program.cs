@@ -12,7 +12,7 @@ namespace _46Demo_EntityFramework
             // UI - Buissness Presentation Logic
             while (true) 
             {
-                Console.WriteLine("Select db operations: 1. Select, 2. Insert, 3. Update, 4. Delete");
+                Console.WriteLine("Select db operations: 1. Select, 2. Insert, 3. Update, 4. Delete , 5. Select using stored Procedure");
                 int opChoice = Convert.ToInt32(Console.ReadLine());
                 switch (opChoice)
                 {
