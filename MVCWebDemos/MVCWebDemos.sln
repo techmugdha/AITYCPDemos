@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05Demo_ReturnTypesOfActionM
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06Demo_ViewBag_ViewData_TempData", "06Demo_ViewBag_ViewData_TempData\06Demo_ViewBag_ViewData_TempData.csproj", "{A529DFFD-0668-4844-8730-5197B5C39A8B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07Demo_ViewModel", "07Demo_ViewModel\07Demo_ViewModel.csproj", "{83B7E313-0368-4F62-94FF-2D597487199F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{A529DFFD-0668-4844-8730-5197B5C39A8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A529DFFD-0668-4844-8730-5197B5C39A8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A529DFFD-0668-4844-8730-5197B5C39A8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83B7E313-0368-4F62-94FF-2D597487199F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83B7E313-0368-4F62-94FF-2D597487199F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83B7E313-0368-4F62-94FF-2D597487199F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83B7E313-0368-4F62-94FF-2D597487199F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

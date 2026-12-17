@@ -1,0 +1,55 @@
+﻿@model _07Demo_ViewModel.Models.CdacViewModel
+@* @using _07Demo_ViewModel.Models *@
+
+@* Strongly-typed View : IEnumerable<_07Demo_ViewModel.Models.Emp> *@
+<h1>Index : Home</h1>
+<hr />
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Address</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model.allEmpsRecords)
+        {
+            <tr>
+                <td>@emp.Id</td>
+                <td>@emp.Name</td>
+                <td>@emp.Address</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<hr />
+<hr />
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Address</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var cust in Model.allCustomerRecords)
+        {
+            <tr>
+                <td>@cust.CId</td>
+                <td>@cust.CName</td>
+                <td>@cust.BillAmount</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+
+
+
+
