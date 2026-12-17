@@ -18,6 +18,8 @@ namespace _03Demo_MVCCore
             // : /Home/Index
             // : /Home/Index/{id?}
 
+            // Conventional Based Routing 
+
             //app.MapDefaultControllerRoute();
             app.MapControllerRoute(
                 name:"default",
