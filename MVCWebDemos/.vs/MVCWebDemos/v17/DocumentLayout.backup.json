@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{77F7FE49-7E9A-4C98-A1BC-CDEFE94FC42B}|01Demo_EFCore\\01Demo_EFCore.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\01demo_efcore\\views\\home\\getcustomerdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{77F7FE49-7E9A-4C98-A1BC-CDEFE94FC42B}|01Demo_EFCore\\01Demo_EFCore.csproj|solutionrelative:01demo_efcore\\views\\home\\getcustomerdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7C3E4EE2-8AD4-48E4-BFFB-2469A44515EA}|03Demo_MVCCore\\03Demo_MVCCore.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\03demo_mvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3E4EE2-8AD4-48E4-BFFB-2469A44515EA}|03Demo_MVCCore\\03Demo_MVCCore.csproj|solutionrelative:03demo_mvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{77F7FE49-7E9A-4C98-A1BC-CDEFE94FC42B}|01Demo_EFCore\\01Demo_EFCore.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\01demo_efcore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{77F7FE49-7E9A-4C98-A1BC-CDEFE94FC42B}|01Demo_EFCore\\01Demo_EFCore.csproj|solutionrelative:01demo_efcore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C3E4EE2-8AD4-48E4-BFFB-2469A44515EA}|03Demo_MVCCore\\03Demo_MVCCore.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\03demo_mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3E4EE2-8AD4-48E4-BFFB-2469A44515EA}|03Demo_MVCCore\\03Demo_MVCCore.csproj|solutionrelative:03demo_mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{77F7FE49-7E9A-4C98-A1BC-CDEFE94FC42B}|01Demo_EFCore\\01Demo_EFCore.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\01demo_efcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{77F7FE49-7E9A-4C98-A1BC-CDEFE94FC42B}|01Demo_EFCore\\01Demo_EFCore.csproj|solutionrelative:01demo_efcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C3E4EE2-8AD4-48E4-BFFB-2469A44515EA}|03Demo_MVCCore\\03Demo_MVCCore.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\03demo_mvccore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C3E4EE2-8AD4-48E4-BFFB-2469A44515EA}|03Demo_MVCCore\\03Demo_MVCCore.csproj|solutionrelative:03demo_mvccore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 312,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,41 +46,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GetCustomerData.cshtml",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\01Demo_EFCore\\Views\\Home\\GetCustomerData.cshtml",
-              "RelativeDocumentMoniker": "01Demo_EFCore\\Views\\Home\\GetCustomerData.cshtml",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\01Demo_EFCore\\Views\\Home\\GetCustomerData.cshtml",
-              "RelativeToolTip": "01Demo_EFCore\\Views\\Home\\GetCustomerData.cshtml",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\03Demo_MVCCore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "03Demo_MVCCore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\03Demo_MVCCore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "03Demo_MVCCore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-16T13:04:37.676Z",
+              "WhenOpened": "2026-12-17T07:05:43.55Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\01Demo_EFCore\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "01Demo_EFCore\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\01Demo_EFCore\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "01Demo_EFCore\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAmwA8AAAAsAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\03Demo_MVCCore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "03Demo_MVCCore\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\03Demo_MVCCore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "03Demo_MVCCore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T12:46:28.348Z",
+              "WhenOpened": "2026-12-17T07:03:46.335Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\01Demo_EFCore\\Program.cs",
-              "RelativeDocumentMoniker": "01Demo_EFCore\\Program.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\01Demo_EFCore\\Program.cs",
-              "RelativeToolTip": "01Demo_EFCore\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA2wA8AAAAmAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\03Demo_MVCCore\\Program.cs",
+              "RelativeDocumentMoniker": "03Demo_MVCCore\\Program.cs",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\03Demo_MVCCore\\Program.cs",
+              "RelativeToolTip": "03Demo_MVCCore\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA2wBgAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T12:15:37.58Z",
+              "WhenOpened": "2026-12-17T06:58:45.204Z",
               "EditorCaption": ""
             }
           ]

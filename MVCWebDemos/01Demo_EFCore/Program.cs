@@ -23,16 +23,19 @@ namespace _01Demo_EFCore
             {
                 app.UseExceptionHandler("/Home/Error");
             }
+            // Middlewares Methods/ Classes: helper classess
             app.UseRouting();
 
             app.UseAuthorization();
 
             app.MapStaticAssets();
+
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}")
                 .WithStaticAssets();
 
+            // With all the dependencies and helper Methods/ Middleware calls, Now my web application is ready to host on IIS / Kestrel Web Server. So host my application/ configure my application and also launch my application.
             app.Run();
         }
     }
