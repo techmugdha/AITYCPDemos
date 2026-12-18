@@ -19,6 +19,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07Demo_ViewModel", "07Demo_
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "08Demo_LayoutPages", "08Demo_LayoutPages\08Demo_LayoutPages.csproj", "{C9A18BAE-7DA7-4146-B491-99C02D022D87}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09Demo_ConnectedADoNET", "09Demo_ConnectedADoNET\09Demo_ConnectedADoNET.csproj", "{4E7F39F8-CB24-47A8-B64B-BEE9A9785487}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "10Demo_MVCFilters", "10Demo_MVCFilters\10Demo_MVCFilters.csproj", "{3EA6618F-38D8-4F03-B71B-4B1549A4649B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -57,6 +61,14 @@ Global
 		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E7F39F8-CB24-47A8-B64B-BEE9A9785487}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E7F39F8-CB24-47A8-B64B-BEE9A9785487}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E7F39F8-CB24-47A8-B64B-BEE9A9785487}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E7F39F8-CB24-47A8-B64B-BEE9A9785487}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EA6618F-38D8-4F03-B71B-4B1549A4649B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EA6618F-38D8-4F03-B71B-4B1549A4649B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EA6618F-38D8-4F03-B71B-4B1549A4649B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EA6618F-38D8-4F03-B71B-4B1549A4649B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

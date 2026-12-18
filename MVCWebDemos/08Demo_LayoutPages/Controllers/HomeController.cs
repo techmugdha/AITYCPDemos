@@ -1,4 +1,5 @@
 ﻿using _08Demo_LayoutPages.Models;
+using _09Demo_TagHelpers.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace _08Demo_LayoutPages.Controllers
@@ -51,6 +52,11 @@ namespace _08Demo_LayoutPages.Controllers
                 Message = "New Years offer:  Grab 50% discount!"
             };
             return View(vm);
+        }
+
+        public IActionResult GetNewUserDetails(NewUser newuser)//Model Binder
+        {
+            return View(newuser);
         }
     }
 }
