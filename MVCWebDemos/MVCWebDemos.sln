@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06Demo_ViewBag_ViewData_Tem
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07Demo_ViewModel", "07Demo_ViewModel\07Demo_ViewModel.csproj", "{83B7E313-0368-4F62-94FF-2D597487199F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "08Demo_LayoutPages", "08Demo_LayoutPages\08Demo_LayoutPages.csproj", "{C9A18BAE-7DA7-4146-B491-99C02D022D87}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{83B7E313-0368-4F62-94FF-2D597487199F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{83B7E313-0368-4F62-94FF-2D597487199F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{83B7E313-0368-4F62-94FF-2D597487199F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9A18BAE-7DA7-4146-B491-99C02D022D87}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

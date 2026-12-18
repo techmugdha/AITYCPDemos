@@ -1,0 +1,11 @@
+﻿@model _08Demo_LayoutPages.Models.Product
+
+<section class="card" style="max-width: 320px">
+    <img src="@(Model.ImageUrl)" asp-append-version=true class="card-img-top" alt="product">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Name</h4>
+        <p class="card-text">@Model.Price</p>
+        <p class="card-text">@Model.Description</p>
+        <a href="/Home/ShowProduct/@Model.Id" class="btn-solid theme-primary">Show Deatils</a>
+    </div>
+</section>

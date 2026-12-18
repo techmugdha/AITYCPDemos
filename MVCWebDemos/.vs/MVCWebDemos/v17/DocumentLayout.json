@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{83B7E313-0368-4F62-94FF-2D597487199F}|07Demo_ViewModel\\07Demo_ViewModel.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\07demo_viewmodel\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{83B7E313-0368-4F62-94FF-2D597487199F}|07Demo_ViewModel\\07Demo_ViewModel.csproj|solutionrelative:07demo_viewmodel\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C9A18BAE-7DA7-4146-B491-99C02D022D87}|08Demo_LayoutPages\\08Demo_LayoutPages.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\08demo_layoutpages\\views\\shared\\_layout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9A18BAE-7DA7-4146-B491-99C02D022D87}|08Demo_LayoutPages\\08Demo_LayoutPages.csproj|solutionrelative:08demo_layoutpages\\views\\shared\\_layout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{83B7E313-0368-4F62-94FF-2D597487199F}|07Demo_ViewModel\\07Demo_ViewModel.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\07demo_viewmodel\\models\\cdacviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{83B7E313-0368-4F62-94FF-2D597487199F}|07Demo_ViewModel\\07Demo_ViewModel.csproj|solutionrelative:07demo_viewmodel\\models\\cdacviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{83B7E313-0368-4F62-94FF-2D597487199F}|07Demo_ViewModel\\07Demo_ViewModel.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\07demo_viewmodel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{83B7E313-0368-4F62-94FF-2D597487199F}|07Demo_ViewModel\\07Demo_ViewModel.csproj|solutionrelative:07demo_viewmodel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C9A18BAE-7DA7-4146-B491-99C02D022D87}|08Demo_LayoutPages\\08Demo_LayoutPages.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\08demo_layoutpages\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9A18BAE-7DA7-4146-B491-99C02D022D87}|08Demo_LayoutPages\\08Demo_LayoutPages.csproj|solutionrelative:08demo_layoutpages\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 312,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,41 +42,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CdacViewModel.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\07Demo_ViewModel\\Models\\CdacViewModel.cs",
-              "RelativeDocumentMoniker": "07Demo_ViewModel\\Models\\CdacViewModel.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\07Demo_ViewModel\\Models\\CdacViewModel.cs",
-              "RelativeToolTip": "07Demo_ViewModel\\Models\\CdacViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T13:13:32.259Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\07Demo_ViewModel\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "07Demo_ViewModel\\Views\\Home\\Index.cshtml",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\07Demo_ViewModel\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "07Demo_ViewModel\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-17T12:47:54.183Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "_Layout1.cshtml",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\08Demo_LayoutPages\\Views\\Shared\\_Layout1.cshtml",
+              "RelativeDocumentMoniker": "08Demo_LayoutPages\\Views\\Shared\\_Layout1.cshtml",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\08Demo_LayoutPages\\Views\\Shared\\_Layout1.cshtml",
+              "RelativeToolTip": "08Demo_LayoutPages\\Views\\Shared\\_Layout1.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T07:21:44.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\07Demo_ViewModel\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "07Demo_ViewModel\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\07Demo_ViewModel\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "07Demo_ViewModel\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBYAAAA1AAAAAAAAAA==",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\08Demo_LayoutPages\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "08Demo_LayoutPages\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\08Demo_LayoutPages\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "08Demo_LayoutPages\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswAgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T11:50:50.217Z",
+              "WhenOpened": "2026-12-18T07:21:35.696Z",
               "EditorCaption": ""
             }
           ]
