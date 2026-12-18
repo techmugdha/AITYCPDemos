@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("08Demo_LayoutPages")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e991c75c51f9beb3d5c96d6944d008c82199c9e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+211fead8b11edf377704d1d7eed2a7863ea5a67a")]
 [assembly: System.Reflection.AssemblyProductAttribute("08Demo_LayoutPages")]
 [assembly: System.Reflection.AssemblyTitleAttribute("08Demo_LayoutPages")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
