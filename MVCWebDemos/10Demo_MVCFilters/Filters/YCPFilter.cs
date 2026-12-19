@@ -7,7 +7,13 @@ namespace _10Demo_MVCFilters.Filters
     {
         public override void OnActionExecuting(ActionExecutingContext context)
         {
-            
+            //base.OnActionExecuting(context);
+            var path = context.HttpContext.Request.Path.ToString();
+            var controllername = ((context.Controller as Microsoft.AspNetCore.Mvc.Controller).ControllerContext).RouteData.Values["controller"];
+
+            var actionname = ((context.Controller as Microsoft.AspNetCore.Mvc.Controller).ControllerContext).RouteData.Values["action"];
+
+            // Use Logger to log this
         }
         public override void OnActionExecuted(ActionExecutedContext context)
         {

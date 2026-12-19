@@ -3,7 +3,8 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace _10Demo_MVCFilters.Controllers
 {
-    [YCPFilter]
+    //[AuthFilter]
+    //[YCPFilter]
     public class BaseController : Controller
     {
         

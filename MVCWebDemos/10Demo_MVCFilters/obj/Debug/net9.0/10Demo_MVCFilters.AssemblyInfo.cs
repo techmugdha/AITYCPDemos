@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("10Demo_MVCFilters")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1c32bd17305dac95c67d51abf6cc2953e37eedb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2d460a75e222e217a7d81026ace1f1462018792f")]
 [assembly: System.Reflection.AssemblyProductAttribute("10Demo_MVCFilters")]
 [assembly: System.Reflection.AssemblyTitleAttribute("10Demo_MVCFilters")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

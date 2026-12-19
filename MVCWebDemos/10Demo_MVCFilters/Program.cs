@@ -1,3 +1,5 @@
+using _10Demo_MVCFilters.Filters;
+
 namespace _10Demo_MVCFilters
 {
     public class Program
@@ -8,18 +10,20 @@ namespace _10Demo_MVCFilters
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddSession();
+      builder.Services.AddExceptionHandler<CustomExceptionFilter>();
 
             var app = builder.Build();
 
-            // Configure the HTTP request pipeline.
-            if (!app.Environment.IsDevelopment())
-            {
-                app.UseExceptionHandler("/Home/Error");
-            }
+            //// Configure the HTTP request pipeline.
+            //if (!app.Environment.IsDevelopment())
+            //{
+                app.UseExceptionHandler("/Error/HandleError");
+            //}
             app.UseRouting();
-
+            app.UseSession();
             app.UseAuthorization();
-
+           
             app.MapStaticAssets();
             app.MapControllerRoute(
                 name: "default",

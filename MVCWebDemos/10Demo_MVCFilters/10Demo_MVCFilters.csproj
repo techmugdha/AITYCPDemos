@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Logger\LogData\" />
+    <Folder Include="Loggers\LogData\" />
   </ItemGroup>
 
 </Project>

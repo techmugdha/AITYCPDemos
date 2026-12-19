@@ -7,11 +7,13 @@ using Microsoft.AspNetCore.Mvc;
 namespace _10Demo_MVCFilters.Controllers
 {
     //[YCPFilter]
-    public class HomeController : BaseController
+    //[AuthFilter]
+    public class HomeController : Controller
     {
         //[YCPFilter]
         public IActionResult Index()
         {
+            //ViewBag
             return View();
         }
 
@@ -19,10 +21,10 @@ namespace _10Demo_MVCFilters.Controllers
         {
             return View();
         }
-        public IActionResult GetData([ModelBinder(typeof(EmpModelBinder))]List<Emp> emps)
-        {
-            return null;
-        }
+        //public IActionResult GetData([ModelBinder(typeof(EmpModelBinder))]List<Emp> emps)
+        //{
+        //    return null;
+        //}
 
         //[YCPFilter]
         public IActionResult Privacy()

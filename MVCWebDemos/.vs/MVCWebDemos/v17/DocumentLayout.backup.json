@@ -3,28 +3,20 @@
   "WorkspaceRootPath": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\10demo_mvcfilters\\filters\\ycpfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|solutionrelative:10demo_mvcfilters\\filters\\ycpfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\11demo_crud_ef_webapis\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|solutionrelative:11demo_crud_ef_webapis\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\10demo_mvcfilters\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|solutionrelative:10demo_mvcfilters\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\11demo_crud_ef_webapis\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|solutionrelative:11demo_crud_ef_webapis\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\10demo_mvcfilters\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|solutionrelative:10demo_mvcfilters\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\11demo_crud_ef_webapis\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|solutionrelative:11demo_crud_ef_webapis\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\10demo_mvcfilters\\views\\home\\demo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|solutionrelative:10demo_mvcfilters\\views\\home\\demo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\10demo_mvcfilters\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|solutionrelative:10demo_mvcfilters\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\10demo_mvcfilters\\views\\shared\\_layout2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EA6618F-38D8-4F03-B71B-4B1549A4649B}|10Demo_MVCFilters\\10Demo_MVCFilters.csproj|solutionrelative:10demo_mvcfilters\\views\\shared\\_layout2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|d:\\2026\\dotnet\\aitycpdemos\\mvcwebdemos\\11demo_crud_ef_webapis\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34E047D9-70F1-4D33-AEF9-740DC2CFE34E}|11Demo_CRUD_EF_WebAPIs\\11Demo_CRUD_EF_WebAPIs.csproj|solutionrelative:11demo_crud_ef_webapis\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 312,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,80 +50,54 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T07:56:58.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Demo.cshtml",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Views\\Home\\Demo.cshtml",
-              "RelativeDocumentMoniker": "10Demo_MVCFilters\\Views\\Home\\Demo.cshtml",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Views\\Home\\Demo.cshtml",
-              "RelativeToolTip": "10Demo_MVCFilters\\Views\\Home\\Demo.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Create.cshtml",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-18T13:27:36.524Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "_Layout2.cshtml",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Views\\Shared\\_Layout2.cshtml",
-              "RelativeDocumentMoniker": "10Demo_MVCFilters\\Views\\Shared\\_Layout2.cshtml",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Views\\Shared\\_Layout2.cshtml",
-              "RelativeToolTip": "10Demo_MVCFilters\\Views\\Shared\\_Layout2.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-18T13:22:16.277Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "BaseController.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Controllers\\BaseController.cs",
-              "RelativeDocumentMoniker": "10Demo_MVCFilters\\Controllers\\BaseController.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Controllers\\BaseController.cs",
-              "RelativeToolTip": "10Demo_MVCFilters\\Controllers\\BaseController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:05:16.147Z",
+              "WhenOpened": "2026-12-19T07:45:37.021Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "DemoController.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Controllers\\DemoController.cs",
-              "RelativeDocumentMoniker": "10Demo_MVCFilters\\Controllers\\DemoController.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Controllers\\DemoController.cs",
-              "RelativeToolTip": "10Demo_MVCFilters\\Controllers\\DemoController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:04:47.781Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "11Demo_CRUD_EF_WebAPIs\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T07:23:31.807Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "YCPFilter.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Filters\\YCPFilter.cs",
-              "RelativeDocumentMoniker": "10Demo_MVCFilters\\Filters\\YCPFilter.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Filters\\YCPFilter.cs",
-              "RelativeToolTip": "10Demo_MVCFilters\\Filters\\YCPFilter.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAvwBEAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T12:55:28.43Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "10Demo_MVCFilters\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\10Demo_MVCFilters\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "10Demo_MVCFilters\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAA0AAAAwmZmZmVk1wBIAAAAIAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "11Demo_CRUD_EF_WebAPIs\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\2026\\DotNet\\AITYCPDemos\\MVCWebDemos\\11Demo_CRUD_EF_WebAPIs\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "11Demo_CRUD_EF_WebAPIs\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwDcAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T12:41:46.807Z",
+              "WhenOpened": "2026-12-19T07:13:10.294Z",
               "EditorCaption": ""
             }
           ]
