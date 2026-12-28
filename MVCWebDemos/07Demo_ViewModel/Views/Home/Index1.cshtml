@@ -1,0 +1,18 @@
+﻿<h1>Index : Home</h1>
+<hr />
+
+<ol>
+    @* C# code block : Synatx "Razor Syntax" *@
+    @foreach (var fruit in ViewBag.Fruits)
+    {
+        <li>@fruit</li>
+    }
+
+    @{
+        var data = ViewData["Fruits"] as List<string>;
+        @foreach (var fruit in data)
+        {
+            <li>@fruit</li>
+        }
+    }
+</ol>

@@ -1,0 +1,16 @@
+﻿@model _08Demo_LayoutPages.Models.ProductViewModel
+
+<section class="card" style="max-width: 320px">
+    <img src="@(Model.Product.ImageUrl)" asp-append-version=true class="card-img-top" alt="product">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Product.Name</h4>
+        <p class="card-text">@Model.Product.Price</p>
+        <p class="card-text">@Model.Product.Description</p>
+
+        <p class="card-text">@Model.CategoryName</p>
+        <p class="card-text">isInStock :  @Model.isInStock</p>
+        <p class="card-text">@Model.Message</p>
+
+        <a href="/Home/GetProducts" class="btn-solid theme-primary">Go Back</a>
+    </div>
+</section>

@@ -1,0 +1,54 @@
+﻿CREATE TABLE [dbo].[Categories] (
+    [CategoryId]   INT            IDENTITY (1, 1) NOT NULL,
+    [CategoryName] NVARCHAR (MAX) NOT NULL,
+    CONSTRAINT [PK_Categories] PRIMARY KEY CLUSTERED ([CategoryId] ASC)
+);
+
+//--------------------------------------------------------------------------
+
+CREATE TABLE [dbo].[Products] (
+    [ProductID]          INT            IDENTITY (1, 1) NOT NULL,
+    [ProductName]        NVARCHAR (MAX) NOT NULL,
+    [ProductDescription] NVARCHAR (MAX) NOT NULL,
+    [ProductImage]       NVARCHAR (MAX) NOT NULL,
+    [ProductPrice]       FLOAT (53)     NOT NULL,
+    [isInStock]          BIT            NOT NULL,
+    [Deals]              NVARCHAR (MAX) NOT NULL,
+    [CategoryId]         INT            NOT NULL,
+    CONSTRAINT [PK_Products] PRIMARY KEY CLUSTERED ([ProductID] ASC),
+    CONSTRAINT [FK_Products_Categories_CategoryId] FOREIGN KEY ([CategoryId]) REFERENCES [dbo].[Categories] ([CategoryId]) ON DELETE CASCADE
+);
+
+
+GO
+CREATE NONCLUSTERED INDEX [IX_Products_CategoryId]
+    ON [dbo].[Products]([CategoryId] ASC);
+
+//-------------------------------------------------------------------------------
+
+For Categories Table insert records:
+
+INSERT INTO Categories VALUES ('Electronics')
+INSERT INTO Categories VALUES ('Clothes')
+
+//-------------------------------------------------------------------------------
+
+For Products Table insert records:
+
+INSERT INTO Products VALUES ('Mobile','iPhone 17 Pro Max','images/products/1.png',150000,True,'20% off till 15th November 2026',1)
+
+INSERT INTO Products VALUES ('Laptop','ASUS Zenbook','images/products/2.png',90000,True,'Get Bag, Mouse Pad and 2Tb Pendrive',1)
+
+INSERT INTO Products VALUES ('Camera','Sony','images/products/3.png',30000,True,'x lense upgrade',1)
+
+INSERT INTO Products VALUES ('LED','LED Lights Sets','images/products/5.png',1500,True,'no offer',1)
+
+INSERT INTO Products VALUES ('Jacket','Denim Casual Jacket','images/products/5.png',1500,True,'no offer',2)
+
+INSERT INTO Products VALUES ('HJacket','Hoodie Jacket','images/products/6.webp',8999,True,'no offer',2)
+
+INSERT INTO Products VALUES ('T-Shirt','Casual T-Shirt','images/products/7.webp',6599,True,'10% off',2)
+
+INSERT INTO Products VALUES ('Cap','Cool Brown Cap','images/products/8.webp',899,True,'Buy one Get one Free',2)
+
+//---------------------------------------------------------------------------------------------------------------

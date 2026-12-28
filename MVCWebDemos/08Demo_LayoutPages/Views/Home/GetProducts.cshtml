@@ -1,0 +1,13 @@
+﻿@model IEnumerable<_08Demo_LayoutPages.Models.Product>
+
+<h1 class="text-bg-secondary">Product Data</h1>
+<div class="container">
+    <div class="row p-1">
+        @{
+            @foreach (var product in Model)
+            {
+                <partial name="_ProductsPartialView" model="product"/>    
+            }
+        }
+    </div>
+</div>

@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/bootstrap/css/bootstrap.css" rel="stylesheet" />    
+</head>
+<body>
+    <header style="background-color:dodgerblue; color:wheat; height:100px; width:100%">
+        <div class="d-flex p-3">
+            <img src="~/images/logo.jpg" alt="logo" height="50px" width="50px"/>
+            <span>Bonaventure Systems</span>
+        </div>
+    </header>
+    <nav class="nav">
+        <a href="/Home/Index" class="nav-item">Home</a> |
+        <a href="/Home/About" class="nav-item">About</a> |
+        <a href="/Home/Contact" class="nav-item">Contact</a> |
+        <a href="/Home/GetEmpData" class="nav-item">EmpData</a> |
+        <a href="/Home/GetProducts" class="nav-item">ProductData</a> |
+    </nav>
+
+    <div class="container">
+        <main style="background-color:cornsilk; color:darkslateblue">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer style="background-color:gold; color:blue; height:100px; width:100%" class="text-center align-content-center">
+        &copy; Bonaventure Systems, Pune
+    </footer>
+    <script src="~/bootstrap/js/bootstrap.js"></script>
+</body>
+</html>

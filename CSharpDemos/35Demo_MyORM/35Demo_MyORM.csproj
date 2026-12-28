@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>_35Demo_MyORM</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\33Demo_MyORMAttributes\33Demo_MyORMAttributes.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="SqlQueries\" />
+  </ItemGroup>
+
+</Project>

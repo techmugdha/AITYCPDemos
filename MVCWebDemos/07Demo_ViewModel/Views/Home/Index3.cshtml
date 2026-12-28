@@ -1,0 +1,64 @@
+﻿@model System.Collections.ArrayList
+@using _07Demo_ViewModel.Models
+
+@* Strongly-typed View : IEnumerable<_07Demo_ViewModel.Models.Emp> *@
+<h1>Index : Home</h1>
+<hr />
+
+@foreach (var item in Model)
+{
+    @if (item is IEnumerable<Emp>)
+    {
+        List<Emp> allEmps = item as List<Emp>;
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Address</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var emp in allEmps)
+                {
+                    <tr>
+                        <td>@emp.Id</td>
+                        <td>@emp.Name</td>
+                        <td>@emp.Address</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    <hr />
+    <hr />
+    @if (item is IEnumerable<Customer>)
+    {
+        List<Customer> allCustomers = item as List<Customer>;
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Address</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var cust in allCustomers)
+                {
+                    <tr>
+                        <td>@cust.CId</td>
+                        <td>@cust.CName</td>
+                        <td>@cust.BillAmount</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+}
+
+
+
+
+
